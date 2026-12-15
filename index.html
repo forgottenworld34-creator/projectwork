@@ -1,80 +1,108 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <title>Портфоліо</title>
   <style>
-    table {
-      width: 100%;
-      margin: 0 auto;
-      border-collapse: collapse;
-    }
-    td {
-      border: 2px solid black;
-      padding: 15px;
-      vertical-align: top;
-    }
-    .heder {
-      background: red;
-      height: 60px;
-      text-align: center;
-      font-size: 40px;
-      vertical-align: middle;
-    }
-    .menu {
-      height: 100%;
-      background: gray;
-      text-align: center;
-      font-size: 24px;
-      width: 33.33%;
-      vertical-align: middle;
-    }
-    .photo {
-      height: 100%;
-      text-align: center;
-      background: white;
-      font-size: 20px;
-    }
-    .info {
-      height: 90%;
-      font-size: 22px;
-      background: yellow;
-    }
-    .email {
-      height: 60px;
-      background: brown;
-      text-align: center;
-      font-size: 22px;
-      vertical-align: middle;
-    }
+    body {
+  margin: 0;
+  background-color: #0a1d4e;
+  color: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.title {
+  background-color: #ff4d8d;
+  color: #ffffff;
+  text-align: center;
+  font-size: 36px;
+}
+
+.menu-box {
+  width: 33.33%;
+  text-align: center;
+  font-size: 20px;
+}
+.menu-box {
+  width: 33.33%;
+  text-align: center;
+  font-size: 20px;
+  background-color: #ff7a2f;
+  color: #ffffff;
+}
+
+.quote {
+  background-color: #132c6e;
+  color: #ffd6e7;
+  text-align: center;
+  font-size: 18px;
+}
+.photo-cell {
+  width: 35%;
+  text-align: center;
+}
+
+.photo-cell img {
+  width: 220px;
+}
+.info-cell {
+  width: 65%;
+}
+
+.info-list {
+  line-height: 1.7;
+}
   </style>
 </head>
 <body>
-
+    
+  
   <table>
     <tr>
-      <td colspan="3" class="heder">Портфоліо</td>
+      <td class="title">Портфоліо</td>
     </tr>
+  </table>
 
+  
+  <table>
     <tr>
-      <td class="menu">Про мене</td>
-      <td class="menu">ksle</td>
-      <td class="menu">neje</td>
+      <td class="menu-box m1">Головна</td>
+      <td class="menu-box m2">Мої захоплення</td>
+      <td class="menu-box m3">Мої цілі</td>
     </tr>
-<td class="photo">фото</td>
-      <td class="photo">
-        <img src="IMG_20261202_141111.jpg" alt="Моє фото" style="max-width: 100%; max-height: 270px; object-fit: cover;">
-      </td>
-    <tr>
-      <td colspan="2" class="info">
-        Галушко Ростислав Ігорович 
-        учень 2 лінгвістичного 2 курс
-        ніжинського міського ліцею<br>
-     
-      </td>
-      
-    </tr>
-    
+  </table>
 
-      <td colspan="3" class="email">Email: rostgalusko8@gmail.com</td>
+  
+  <table>
+    <tr>
+      <td class="quote">«Всьо решино — ніхто не винен, просто так буває» — Валентин Стрикало</td>
+    </tr>
+  </table>
+
+  
+  <table>
+    <tr>
+      <td class="photo-cell">
+        <img src="me.jpg" alt="Моє фото">
+      </td>
+      <td class="info-cell">
+        <ul class="info-list">
+          <li><strong>ПІБ:</strong> Ростислав</li>
+          <li><strong>День народження:</strong> 6 листопада</li>
+          <li><strong>Місце навчання:</strong> ліцей у Ніжині</li>
+          <li><strong>Клас:</strong> 11 клас</li>
+          <li><strong>Інтереси:</strong> манґа, спорт, малювання, музика та гітара</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+  
+  <table>
+    <tr>
+      <td class="address-bar">Ніжин, Україна</td>
     </tr>
   </table>
 
